@@ -6,7 +6,7 @@ A collection of backend projects built with Node.js, Express, MongoDB, JWT, Sock
 
 | Project | Status | Description |
 |---------|--------|-------------|
-| Module Base Function | ✅ | Node Js module base code and understand how it work |
+| Module Base Functions | ✅ | Node Js module base code and understand how to module base code and module.exports work |
 
 ## Technologies
 
